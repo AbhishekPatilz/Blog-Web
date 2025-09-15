@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+    height: 100%;
+    width: 100%;
+}
+.container{
+    max-width: 85vw;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    /* background-color: aqua; */
+}
+.header_container{
+    margin-bottom: 2.5rem;
+    border: 1px solid rgba(218, 213, 213, 0.34);
+    border-radius: 5px;
+}
+.h_tital{
+    margin-bottom: 1rem;
+    /* line-height: 2rem; */
+    text-align: center;
+}
+.h_dis{
+    max-width: 568px;
+    text-align: center;
+    color: rgb(64, 55, 55);
+    margin: 0 auto;
+    
+}
+.main_container{
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(1,1fr);
+    /* grid-template-rows: repeat(2,1fr); */
+}
+
+@media (min-width:750px) {
+    .main_container{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (min-width:1080px) {
+    .main_container{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+@media (min-width:1400px) {
+    .main_container{
+        grid-template-columns: repeat(4,1fr);
+    }
+}
+.card_container{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(220, 215, 215, 0.852);
+    border-radius: 5px;
+    overflow: hidden;
+}
+.img_container{
+position: relative;
+overflow: hidden;
+height: 12rem;
+}
+.card_img{
+object-fit: cover;
+object-position: center;
+position: absolute;
+height: 100%;
+width: 100%;
+}
+.card_tital{
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    font-size: 1rem;
+    margin-bottom: 0.6rem;
+}
+.card_container:hover .card_img{
+    transform: scale(1.1);
+    transition-duration: 100ms;
+}
+.cardtital_ancor:hover h3{
+    color: blue;
+}
+a{
+    color: rgb(65, 61, 61);
+    text-decoration: none;
+}.card_dis{
+color: rgb(66, 61, 61);
+}
+.card_footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1.5rem;
+    padding-bottom: 1rem;
+}
+.card_author{
+    display: flex;
+    align-items: center;
+    
+    
+}
+.avtarimgcon{
+    height: 2.5rem;
+    width: 2.5rem;
+    overflow: hidden;
+    border: 1px solid rgb(114, 112, 112);
+    border-radius: 50%;
+    background-color: rgb(232, 223, 223);
+    margin-right: 1rem;
+}
+.author_info{
+    display: flex;
+    flex-direction: column;
+}
+.cardtital_ancor{
+    margin-bottom: 1rem;
+}
+.author_tag{
+    font-size: 0.7rem;
+}
